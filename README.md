@@ -1,108 +1,64 @@
-<div id="top"></div>
+# Loan Management System
 
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="Screenshot 2022-02-19 at 11-25-00 Login - LoanManagementSystem.png" alt="Logo" width="80" height="80">
-  </a>
+A web-based loan management application built with ASP.NET Core 5 and Entity Framework Core.
 
-  <h3 align="center"> Loan Management System using .NET Core 5 EF, LINQ and MSSQL </h3>
+## Overview
 
-  <p align="center">
-    <br />
+This project provides a foundation for managing loan-related records through a browser-based application. The repository includes areas for controllers, data access, helpers, Razor views and static web assets.
 
-  </p>
-</div>
+## Technology stack
 
+- ASP.NET Core 5
+- C#
+- Entity Framework Core 5
+- Microsoft SQL Server
+- LINQ
+- Razor Views
+- Bootstrap and jQuery
 
+## Screenshots
 
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li> 
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
+The repository includes screenshots of the application, including the login, administrator, loan, customer and reporting screens.
 
+## Prerequisites
 
+- Visual Studio 2022 or compatible .NET 5 tooling
+- .NET 5 SDK
+- SQL Server
+- SQL Server Management Studio (optional)
 
-<!-- ABOUT THE PROJECT -->
-## Project
+> **Note:** .NET 5 is out of support. Treat this as a legacy/demo project and consider upgrading it to a supported .NET release before production use.
 
-<img src="Screenshot 2022-02-19 at 11-25-36 Login - LoanManagementSystem.png">
-<img src="Screenshot 2022-02-19 at 11-26-17 Administrator - LoanManagementSystem.png">
-<img src="Screenshot 2022-02-19 at 11-26-45 View Loan - LoanManagementSystem.png">
-<img src="Screenshot 2022-02-19 at 11-27-19 Report - LoanManagementSystem.png">
-<img src="Screenshot 2022-02-19 at 11-28-30 Customer - LoanManagementSystem.png">
-<img src="Screenshot 2022-02-19 at 11-29-29 Loan - LoanManagementSystem.png">
+## Run locally
 
-### Built With
-
-This section should list any major frameworks/libraries used to bootstrap your project. 
-* [.NET Core 5](https://donnet.org/)
-* [Entity FrameWork](https://ef.org/)
-* [LINQ](https://Linq.org/)
-* [Microsoft SQL Server ](https://Microsoft.com/)
-* [Bootstrap](https://getbootstrap.com)
-* [JQuery](https://jquery.com)
-
-
-<!-- GETTING STARTED -->
-## Getting Started
-
-This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
-
-### Prerequisites
-
-This is an example of how to list things you need to use the software and how to install them.
-1. Microsoft Visual Studio 2022
-2. MS SQL SERVER Management Studio 2018
-3. Browser (Firefox, Chrome, Explorer, Safari)
-
-### Installation
-
-_Below is an example of how you can instruct your audience on installing and setting up your app. This template doesn't rely on any external dependencies or services._
-
-1. Migrate The Database
-   ```sh
-    Add-Migration "migrationstring"
-    Update-Database
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/SAISUDHEERREDDY/Loan-Management-System.git
    ```
-3. Install Nuget packages
+2. Open `LoanManagementSystem.csproj` or the solution in Visual Studio.
+3. Configure your SQL Server connection string in the local application settings. Do not commit passwords or production credentials.
+4. Restore NuGet packages.
+5. Apply the Entity Framework Core migrations if the project contains the required migrations:
+   ```powershell
+   Update-Database
+   ```
+6. Build and run the application from Visual Studio.
 
+Database configuration and migration availability may need to be checked against your local environment.
 
-<!-- CONTACT -->
-## Contact
+## Repository structure
 
-Abrham Muche - [@TheGreenHacker](https://tm.com/Abrish-green) - Abrham365Muche@gmail.com
+- `Controllers/` – MVC controllers
+- `Data/` – data access and persistence
+- `Helpers/` – application helper classes
+- `Views/` – Razor views
+- `wwwroot/` – static assets
 
-Project Link: [https://github.com/Abrish-Green/Web-Loan-Management-System-with-.Net-Core](https://github.com/Abrish-Green/Web-Loan-Management-System-with-.Net-Core)
+## Maintainer
 
-<p align="right">(<a href="#top">back to top</a>)</p>
+**Sudheer Reddy**  
+[GitHub](https://github.com/SAISUDHEERREDDY) · [LinkedIn](https://www.linkedin.com/in/sai-sudheer-reddy-1153b4151/)
 
+---
 
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* Student of Addis Ababa University Facality of IT
+This repository is shared as a portfolio/demo project. Review configuration and update dependencies before using it in a production environment.
